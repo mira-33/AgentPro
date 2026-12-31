@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AgentPro | LIC Agent Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section id="auth">
+  <form id="authForm">
+    <h1>AgentPro</h1>
+    <p id="authTitle">Log in to your agent portal</p>
+    <input name="user" placeholder="Username" required>
+    <input name="pass" type="password" placeholder="Password" minlength="4" required>
+    <select name="role"><option>Agent</option><option>Admin</option><option>Manager</option></select>
+    <button id="authBtn">Log in</button>
+    <button type="button" class="link" id="authSwitch">New here? Register</button>
+    <small>Demo login: admin / admin123</small>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <aside id="side"><h2>AgentPro</h2><nav id="nav"></nav></aside>
+  <main>
+    <header>
+      <button id="menu" aria-label="Open menu">☰</button>
+      <h1 id="title"></h1>
+      <span id="who"></span>
+      <button id="theme">Dark mode</button>
+      <button id="logout">Log out</button>
+    </header>
+    <div id="view"></div>
+  </main>
+</div>
+<dialog id="modal"><form id="form"></form></dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
